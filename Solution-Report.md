@@ -14,7 +14,7 @@ O mundo do desporto tem vindo a evoluir continuamente ao longo dos anos, sendo a
 O projeto consistiu no desenvolvimento de uma solução que permite ao árbitro registar as incidências ocorridas durante um jogo de _futsal_. A mesma é constituída por duas aplicações, uma web desenvolvida em _.NET Core_, que fornece acesso a _endpoints_ para manipulação da base de dados, e a aplicação móvel _cross-platform_, desenvolvida usando a _framework Xamarin.Forms_. É ainda suportada por uma base de dados relacional, em _SQL Server_, responsável pelo armazenamento persistente de dados da solução.
 
 <p align="center">
-  <img src="https://i.imgur.com/r9FHHTv.png" title="High Level View" width="60%" height="60%"/>
+  <img src="https://i.imgur.com/r9FHHTv.png" title="High Level View" width="80%" height="80%"/>
 </p>
 
 A aplicação móvel é o único componente da solução que o árbitro percepciona, sendo que a utilização da mesma deverá ser simples e intuitiva. As páginas referentes ao jogo a decorrer têm como objetivo permitir o registo de eventos com o menor número possível de toques no ecrã, existindo a possibilidade de registar um evento sem usar o teclado, que pode ser usado para adicionar uma nota referente a um evento.
@@ -114,7 +114,7 @@ Publicação - Como não existem dependências, as equipas podem executar o seu 
 O diagrama representado representa a base de dados existente em SQL Server alojada no Azure sobre a forma de uma base de dados como serviço, permitindo o armazenamento de dados de forma persistente.
 
 <p align="center">
-  <img src="https://i.imgur.com/jkdO487.png" title="Database diagram" width="60%" height="60%"/>
+  <img src="https://i.imgur.com/jkdO487.png" title="Database diagram" width="80%" height="80%"/>
 </p>
 
 **Aplicação Web em .NET Core:**
@@ -122,7 +122,7 @@ O diagrama representado representa a base de dados existente em SQL Server aloja
 A aplicação Web desenvolvida em .NET Core é responsável pela constituição dos _endpoints_ para comunicação com a aplicação móvel, a mesma encontra-se alojada no Azure sobre a forma de uma Web App. Esta foi a tecnologia usada para desenvolver a aplicação web devido ao facto de ser _open-source_ e _cross-platform_, a mesma permite o desenvolvimento de websites, serviços e aplicações de consola.
 
 <p align="center">
-  <img src="https://i.imgur.com/6zR1xJw.png" title="eReferee - Server" width="60%" height="60%"/>
+  <img src="https://i.imgur.com/6zR1xJw.png" title="eReferee - Server" width="80%" height="80%"/>
 </p>
  
 **Os _endpoints_ disponibilizados são os seguintes:**
@@ -176,7 +176,7 @@ Desenvolvida em Xamarin.Forms, o que possibilita a sua execução nas plataforma
 **Diagrama de casos de uso:**
 
 <p align="center">
-  <img src="https://i.imgur.com/ZVWxECK.png" title="Use cases" width="60%" height="60%"/>
+  <img src="https://i.imgur.com/ZVWxECK.png" title="Use cases" width="80%" height="80%"/>
 </p>
 
 A figura anterior representa o diagrama de use cases da aplicação de móvel eReferee. Nela estão representados os requisitos funcionais da aplicação e a interação da mesma com o árbitro.
@@ -186,63 +186,63 @@ O árbitro através da aplicação terá acesso ao registo de novo utilizador, c
 ## Mockups
 
 <p align="center">
-  <img src="https://i.imgur.com/K96IRqA.png" title="Mockup 1" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/K96IRqA.png" title="Mockup 1" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/Pgn6bjV.png" title="Mockup 2" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/Pgn6bjV.png" title="Mockup 2" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/V2mIMEu.png" title="Mockup 3" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/V2mIMEu.png" title="Mockup 3" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/KsN9kMi.png" title="Mockup 4" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/KsN9kMi.png" title="Mockup 4" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/mL3YZeP.png" title="Mockup 5" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/mL3YZeP.png" title="Mockup 5" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/Lcyi1Bj.png" title="Mockup 6" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/Lcyi1Bj.png" title="Mockup 6" width="45%" height="45%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/n6RbgNw.png" title="Mockup 7" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/n6RbgNw.png" title="Mockup 7" width="45%" height="45%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/WY4vdRJ.png" title="Mockup 8" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/WY4vdRJ.png" title="Mockup 8" width="45%" height="45%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/4HeqmSK.png" title="Mockup 9" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/4HeqmSK.png" title="Mockup 9" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/35cwAG2.png" title="Mockup 10" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/35cwAG2.png" title="Mockup 10" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/gk8mQ9c.png" title="Mockup 11" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/gk8mQ9c.png" title="Mockup 11" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/6ymOMPd.png" title="Mockup 12" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/6ymOMPd.png" title="Mockup 12" width="45%" height="45%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/DGzy1u7.png" title="Mockup 13" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/DGzy1u7.png" title="Mockup 13" width="45%" height="45%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/oUvgMMg.png" title="Mockup 14" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/oUvgMMg.png" title="Mockup 14" width="30%" height="30%"/>
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/yeAYoc6.png" title="Mockup 15" width="25%" height="25%"/>
+  <img src="https://i.imgur.com/yeAYoc6.png" title="Mockup 15" width="30%" height="30%"/>
 </p>
 
 ***
