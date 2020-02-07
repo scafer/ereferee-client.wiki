@@ -5,8 +5,7 @@
 
 ## Introdução:
 
-Este projeto foi desenvolvido no âmbito da unidade curricular de Desenvolvimento de Aplicações Móveis, lecionada pelos docentes Carlos Serrão e José Américo, com o objetivo de criar um protótipo funcional de uma aplicação móvel em ambiente Android, ficando a cargo dos estudantes a escolha do tema sob o qual se ia basear a sua aplicação. Para além da escolha do tema, os estudantes teriam também de justificar a necessidade de existência da sua aplicação.
-
+Este projeto foi desenvolvido com o objetivo de criar um protótipo funcional de uma aplicação móvel em ambiente Android.
 O mundo do desporto tem vindo a evoluir continuamente ao longo dos anos, sendo a utilização de tecnologia um dos maiores potenciadores dessa evolução. Uma das áreas notáveis dessa utilização foi para a criação de mecanismos que assistam o árbitro humano a tomar decisões, minimizando erros que possam comprometer a justiça desportiva (p/ex. vídeo árbitro). Contribuindo para essa evolução, a nossa aplicação visa colmatar a necessidade existente de geração automática de relatórios de jogo, para submissão às federações responsáveis pelas modalidades. Para além disso, introduz mecanismos que melhoram a comunicação entre os vários membros da equipa de arbitragem e facilitam a sua análise e monitorização do jogo.
 
 ## Caracterização do projeto:
@@ -199,10 +198,6 @@ O árbitro através da aplicação terá acesso ao registo de novo utilizador, c
 
 <p align="center">
   <img src="https://i.imgur.com/KsN9kMi.png" title="Mockup 4" width="30%" height="30%"/>
-</p>
-
-<p align="center">
-  <img src="https://i.imgur.com/mL3YZeP.png" title="Mockup 5" width="30%" height="30%"/>
 </p>
 
 <p align="center">
